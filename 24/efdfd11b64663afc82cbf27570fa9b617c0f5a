@@ -1,0 +1,29 @@
+tests/test_page.py
+  s_0b3ca14b161982::t_ec78f58e3271e1 3585-3588
+  s_0b3ca14b161982::t_5db3ba455033ad 3571-3574,3577
+  s_0b3ca14b161982::t_6653e099580d9c 3578-3581
+  s_0b3ca14b161982::t_51e211af69bffd 3570,3575-3576,3582-3584,3589-3608
+  s_0b3ca14b161982::t_b4c900e65d6562 1428,3569,3609-3610
+README.md
+  s_0b3ca14b161982::t_840b44b5cdb7fe 37,133
+diff_desk_template.html
+  s_0b3ca14b161982::t_c5e1f3f2cb7d04 9317-9324
+  s_0b3ca14b161982::t_02d9f15f0ab9eb 666-675,1740,2184,2412,2497,2543-2546,8616,9315-9316
+  s_0b3ca14b161982::t_df9eb41c0eadb1 9325
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "24efdfd11b64663afc82cbf27570fa9b617c0f5a",
+  "prompts": {},
+  "sessions": {
+    "s_0b3ca14b161982": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa4cda92-bbc9-41b7-b733-d19f3362fc91",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Trinity Chung <trinity.chung@genesis-ai.company>"
+    }
+  }
+}
